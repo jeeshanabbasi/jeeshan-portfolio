@@ -15,7 +15,7 @@
   },
   "scripts": {
     "chat:server": "node server/chat-server.js",
-    "dev": "vite",
+    "dev": "react-scripts start",
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",

@@ -7,7 +7,7 @@ const navItems = [
   { label: 'Contact', href: '#contact' },
 ];
 
-const Header = () => {
+const Header = ({ theme, toggleTheme }) => {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const closeMenu = () => setMenuOpen(false);
@@ -15,8 +15,8 @@ const Header = () => {
   return (
     <header className="site-header">
       <a href="#home" className="brand-mark" onClick={closeMenu}>
-        <span className="brand-mark__title">Bhawani Shankar</span>
-        <span className="brand-mark__subtitle">Full Stack Developer</span>
+        <span className="brand-mark__title">Mohammed Jeeshan</span>
+        <span className="brand-mark__subtitle">Full Stack Web Developer | MERN Stack Developer</span>
       </a>
 
       <button
@@ -37,6 +37,9 @@ const Header = () => {
             {item.label}
           </a>
         ))}
+        <button className="theme-toggle" onClick={toggleTheme} aria-label="Toggle Theme" style={{ background: 'none', border: 'none', fontSize: '1.2rem', cursor: 'pointer' }}>
+          {theme === 'light' ? '🌙' : '☀️'}
+        </button>
         <a href="#contact" className="nav-cta" onClick={closeMenu}>
           Hire Me
         </a>

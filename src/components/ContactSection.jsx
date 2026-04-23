@@ -3,23 +3,28 @@ import React, { useEffect, useMemo, useState } from 'react';
 const contactLinks = [
   {
     label: 'Email',
-    href: 'mailto:bhawaninayak1111@gmail.com',
+    href: 'mailto:jeeshnaabbasi055@gmail.com',
     description: 'Best for hiring conversations and project discussion',
   },
   {
-    label: 'Instagram',
-    href: 'https://instagram.com/bhawani_nyk05',
-    description: 'Primary social DM channel for direct conversation',
+    label: 'LinkedIn',
+    href: 'https://linkedin.com/in/jeeshanabbasi',
+    description: 'Professional profile and networking',
   },
   {
     label: 'GitHub',
-    href: 'https://github.com/bhawaninayak25',
+    href: 'https://github.com/jeeshanabbasi',
     description: 'Code samples and project repositories',
   },
   {
-    label: 'LinkedIn',
-    href: 'https://linkedin.com/in/yourprofile',
-    description: 'Professional profile and networking',
+    label: 'LeetCode',
+    href: 'https://leetcode.com/u/aZeKrXGAs4/',
+    description: 'Algorithm and problem-solving skills',
+  },
+  {
+    label: 'Phone',
+    href: 'tel:8079024831',
+    description: '+91 8079024831',
   },
 ];
 
@@ -220,22 +225,22 @@ const ContactSection = () => {
 
             <div className="chat-actions">
               <a
-                href="https://ig.me/m/bhawani_nyk05"
+                href="https://linkedin.com/in/jeeshanabbasi"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn github"
               >
-                Open Instagram
+                LinkedIn Profile
               </a>
               <a
-                href="https://instagram.com/bhawani_nyk05"
+                href="https://github.com/jeeshanabbasi"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn github"
               >
-                Instagram Profile
+                GitHub Profile
               </a>
-              <a href="mailto:bhawaninayak1111@gmail.com" className="btn live">
+              <a href="mailto:jeeshnaabbasi055@gmail.com" className="btn live">
                 Email Backup
               </a>
             </div>
@@ -259,7 +264,7 @@ const ContactSection = () => {
       </div>
 
       <footer className="site-footer">
-        <p>Designed and developed by Bhawani Shankar.</p>
+        <p>Designed and developed by Mohammed Jeeshan.</p>
       </footer>
     </section>
   );

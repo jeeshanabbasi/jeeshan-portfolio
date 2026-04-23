@@ -8,16 +8,16 @@ const projects = [
     stack: ['React', 'CSS', 'Responsive Design'],
     outcome: 'Sharper personal brand and stronger recruiter-first presentation.',
     liveLink: 'https://portfoliobhawani.vercel.app/',
-    repoLink: 'https://github.com/Bhawaninayak25/portfolio.git',
+    repoLink: 'https://github.com/jeeshanabbasi',
   },
   {
-    title: 'Task Manager App',
+    title: 'Service Management System',
     description:
-      'A full stack productivity application where users can create, organize, and track tasks through a clean interface and API-backed workflow.',
-    stack: ['MERN', 'Authentication', 'CRUD APIs'],
-    outcome: 'Shows CRUD logic, auth flows, and practical dashboard thinking.',
+      'Developed a service booking and management interface using React. Built responsive UI with reusable components.',
+    stack: ['React.js', 'HTML5', 'CSS3', 'Tailwind CSS'],
+    outcome: 'Delivered a streamlined booking experience and scalable component structure.',
     liveLink: '',
-    repoLink: 'https://github.com/yourusername/task-manager',
+    repoLink: 'https://github.com/jeeshanabbasi',
   },
   {
     title: 'E-commerce Website',
@@ -26,7 +26,7 @@ const projects = [
     stack: ['React', 'Node.js', 'MongoDB'],
     outcome: 'Demonstrates product pages, structured data flow, and user journeys.',
     liveLink: '',
-    repoLink: 'https://github.com/yourusername/task-manager',
+    repoLink: 'https://github.com/jeeshanabbasi',
   },
   {
     title: 'WhatsApp Web Clone',
@@ -35,7 +35,7 @@ const projects = [
     stack: ['React', 'UI Architecture', 'Frontend Engineering'],
     outcome: 'Highlights interface cloning skill and reusable component execution.',
     liveLink: '',
-    repoLink: 'https://github.com/yourusername/task-manager',
+    repoLink: 'https://github.com/jeeshanabbasi',
   },
 ];
 
@@ -50,6 +50,10 @@ const ProjectsSection = () => {
       <div className="project-grid">
         {projects.map((project, index) => (
           <article key={project.title} className={`project-card project-card--${(index % 2) + 1}`}>
+            <div className={`project-thumbnail project-thumbnail--${(index % 4) + 1}`}>
+              <span className="project-thumbnail-icon">✦</span>
+            </div>
+            
             <div className="project-card__top">
               <p className="project-label">Case Study</p>
               <h3>{project.title}</h3>
@@ -69,14 +73,14 @@ const ProjectsSection = () => {
 
             <div className="project-links">
               {project.liveLink ? (
-                <a
-                  href={project.liveLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <button
+                  type="button"
                   className="btn live"
+                  onClick={(e) => e.preventDefault()}
+                  style={{ border: 'none', cursor: 'default' }}
                 >
                   Live Demo
-                </a>
+                </button>
               ) : (
                 <span className="btn btn-disabled">Demo Soon</span>
               )}

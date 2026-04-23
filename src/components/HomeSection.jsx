@@ -1,6 +1,6 @@
 import React from 'react';
-import profileImage from '../assets/profile.jpg';
-import resumePDF from '../assets/resume.pdf';
+import profileImage from '../assets/jeeshan_profile.jpg';
+// import resumePDF from '../assets/resume.pdf'; // Add your resume.pdf to src/assets to enable this
 
 const highlights = [
   'Responsive frontend architecture with React',
@@ -32,19 +32,19 @@ const HomeSection = () => {
           </div>
           <h1>
             Building polished web experiences with
-            <span> modern full stack development.</span>
+            <span> modern Full Stack & MERN development.</span>
           </h1>
           <p className="hero-lead">
-            I&apos;m Bhawani Shankar, a BCA graduate and full stack developer from
-            Bikaner focused on React, Node.js, and clean user experiences that
-            feel reliable in production.
+            I&apos;m Mohammed Jeeshan, a Full Stack Web Developer and MERN Stack Developer 
+            from Bikaner, Rajasthan. I specialize in building clean, responsive, and 
+            scalable web solutions with a focus on React, Node.js, and API integration.
           </p>
 
           <div className="hero-actions">
             <a href="#projects" className="button button-primary">
               View Projects
             </a>
-            <a href={resumePDF} className="button button-secondary" download>
+            <a href="/Mohammed_Jeeshan_Resume.pdf" download="Mohammed_Jeeshan_Resume.pdf" className="button button-secondary">
               Download Resume
             </a>
           </div>
@@ -61,9 +61,9 @@ const HomeSection = () => {
             <div className="profile-card__glow"></div>
             <div className="floating-badge floating-badge--top">React + Node.js</div>
             <div className="floating-badge floating-badge--bottom">Job-ready portfolio</div>
-            <img src={profileImage} alt="Bhawani Shankar" className="profile-img" />
+            <img src={profileImage} alt="Mohammed Jeeshan" className="profile-img" />
             <div className="profile-card__content">
-              <p className="profile-card__title">Full Stack Developer</p>
+              <p className="profile-card__title">Full Stack Web Developer</p>
               <p className="profile-card__text">
                 Creating responsive interfaces, scalable features, and polished
                 portfolio-grade products.

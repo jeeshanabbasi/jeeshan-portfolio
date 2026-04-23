@@ -3,15 +3,15 @@ import React from 'react';
 const skillGroups = [
   {
     title: 'Frontend',
-    items: ['React', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Responsive UI'],
+    items: ['HTML5', 'CSS3', 'JavaScript', 'React.js', 'Tailwind CSS', 'Bootstrap'],
   },
   {
     title: 'Backend',
-    items: ['Node.js', 'Express.js', 'REST APIs', 'JWT Auth', 'MongoDB'],
+    items: ['Node.js', 'Express.js', 'Nest.js', 'Axios', 'REST APIs'],
   },
   {
-    title: 'Tools & Workflow',
-    items: ['Git', 'GitHub', 'SQL', 'Docker', 'Deployment'],
+    title: 'Database & Tools',
+    items: ['MySQL', 'MongoDB', 'GitHub', 'Postman'],
   },
 ];
 
